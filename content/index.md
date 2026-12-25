@@ -55,6 +55,26 @@ Catch up on who we are, what has changed and where we are heading next, then jum
 
 ---
 
+## Study English for Second Life
+
+::: split gateway
+~ Free · No sign-up · Menus in German
+
+## The Virtlantis Learning Gateway
+
+A free study portal for English around Second Life, with 286 topics in 22 areas, from your first steps to scripting.
+
+What you will find:
+
+- A searchable topic pool
+- Speaking, writing and research tasks
+- Grammar practice and learning tools
+
+[Open the Learning Gateway](gateway/){.btn}
+:::
+
+---
+
 ## A Safe Space for Educators
 
 Many places in Second Life are open to anyone and anything. Virtlantis is different: it is a protected space for educators and learners, with zero tolerance for disruptions and covenant violations. People who teach or learn here can expect to be left in peace to get on with it.

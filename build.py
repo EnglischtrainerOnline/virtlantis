@@ -25,12 +25,13 @@ IMAGES = {
     "trail": "7445/13141240593_4cba4b8295_b.jpg",
     "lab": "5329/31212302076_6e5ab3fc51_b.jpg",
     "sea": "65535/52669005193_63118a6505_b.jpg",
+    "gateway": "gateway/sl-island.svg",
 }
 NAV = [("worlds", "Worlds"), ("learn", "Learn"), ("teach", "Teach"),
        ("blog", "Blog"), ("library", "Library")]
 FOOTER = [
     ("Virtlantis", [("worlds", "Worlds"), ("holodeck", "The Holodeck"), ("learn", "Learn"),
-                    ("teach", "Teach"), ("start-here", "Start Here"), ("faq", "FAQ")]),
+                    ("gateway/", "Learning Gateway"), ("teach", "Teach"), ("start-here", "Start Here"), ("faq", "FAQ")]),
     ("Share and Create", [("blog", "Community Blog"), ("recipes", "Activity Recipes"),
                           ("library", "Shared Library"), ("prompts", "Prompt Library"),
                           ("contribute", "Contribute to the Library"),
@@ -42,7 +43,8 @@ FOOTER = [
 
 
 def img(name):
-    return FLICKR + IMAGES[name]
+    path = IMAGES[name]
+    return path if path.startswith("gateway/") else FLICKR + path
 
 
 def md(text):
@@ -151,12 +153,15 @@ def render(lines, top=False):
 
 def page(slug, meta, body):
     e = html.escape
-    link = lambda s, t: f'<a href="{s}.html"{" aria-current=page" if s == slug else ""}>{t}</a>'
+    link = lambda s, t: f'<a href="{s if s.endswith("/") else s + ".html"}"{" aria-current=page" if s == slug else ""}>{t}</a>'
     nav = "".join(link(s, t) for s, t in NAV)
     cols = "".join(f"<div><h2>{h}</h2><ul>" + "".join(f"<li>{link(s, t)}</li>" for s, t in items)
                    + "</ul></div>" for h, items in FOOTER)
     home = slug == "index"
     title = "Virtlantis: a free virtual learning community" if home else f"{meta['title']} | Virtlantis"
+    # The Learning Gateway used to live at this address: send its old links on.
+    forward = ("<script>if(location.hash.length>1&&location.hash!=='#main')"
+               "location.replace('gateway/'+location.hash)</script>") if home else ""
     robots = '<meta name="robots" content="noindex">' if UNDER_CONSTRUCTION else ""
     banner = ('<p class="construction"><strong>Under construction.</strong> '
               "<span>This site is being built. Details may change.</span></p>") if UNDER_CONSTRUCTION else ""
@@ -168,6 +173,7 @@ def page(slug, meta, body):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{forward}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">

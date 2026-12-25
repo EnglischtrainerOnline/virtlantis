@@ -18,6 +18,10 @@ The website of Virtlantis, a free virtual learning community in Second Life and 
 
 Do not edit the `.html` files directly. The next build overwrites them.
 
+## Learning Gateway
+
+`gateway/` is the Virtlantis Learning Gateway, copied from `virtlantis/` in `EnglischtrainerOnline.github.io`. It is a separate page: `build.py` does not touch it. Edit it here from now on.
+
 ## Launch
 
 Set `UNDER_CONSTRUCTION = False` in `build.py` and rebuild. This removes the banner and allows search engines to index the site.

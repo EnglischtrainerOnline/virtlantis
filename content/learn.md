@@ -22,6 +22,26 @@ Vocabulary tasks, dialogues and quizzes prepared from in-world scenes.
 :::
 :::
 
+## The Learning Gateway
+
+::: split gateway
+~ Free · No sign-up · Menus in German
+
+## Study at Your Own Pace
+
+A free study portal for English around Second Life, with 286 topics in 22 areas, from your first steps to scripting.
+
+What you will find:
+
+- A searchable topic pool
+- Speaking, writing and research tasks
+- Grammar practice and learning tools
+
+[Open the Learning Gateway](gateway/){.btn}
+:::
+
+Your progress is saved only in your own browser. The Gateway materials are shared under CC BY-NC 4.0 (credit required, non-commercial use only), not under the CC0 default of the Shared Library.
+
 ## Learning Beyond the Classroom
 
 At Virtlantis, learning can happen almost anywhere. A conversation in a café can become a language lesson. A walk through a virtual exhibition can lead to a discussion about history, science or art. A virtual classroom can become a place for people from different countries to work together. Our goal is to make education more enjoyable, practical and social.
