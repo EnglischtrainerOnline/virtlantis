@@ -58,6 +58,6 @@ Exploring is fun. When learners wander through an unusual landscape, find a hidd
 
 A virtual world is not magic, and it does not replace structured study, feedback or a good teacher. It works best as a place to *use* what you learn elsewhere. Combine it with lessons, reading and listening, and treat it as the practice field where all of that finally gets a workout.
 
-::: dark 🧭
+::: dark compass
 **New to Virtlantis?** Our community has welcomed language learners since 2006, and general access is free. Head to the [Start Here](start-here.html) page to take your first steps.
 :::

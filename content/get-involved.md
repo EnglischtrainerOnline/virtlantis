@@ -7,32 +7,32 @@ img: lab
 ## Ways to Contribute
 
 ::: grid
-::: card 🎓
+::: card graduation-cap
 ### Teach
 
 Offer lessons, workshops or conversation activities.
 :::
-::: card 🎨
+::: card palette
 ### Create
 
 Share artwork, music, exhibitions or creative projects.
 :::
-::: card 💡
+::: card lightbulb
 ### Innovate
 
 Experiment with educational technology and new learning ideas.
 :::
-::: card 🔨
+::: card hammer
 ### Build
 
 Help create educational spaces and community environments.
 :::
-::: card 👋
+::: card hand
 ### Welcome
 
 Help new visitors find their way and feel at home.
 :::
-::: card 📣
+::: card megaphone
 ### Share
 
 Tell others about the community and its opportunities.

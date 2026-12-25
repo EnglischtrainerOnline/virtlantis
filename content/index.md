@@ -33,7 +33,7 @@ Share plain-text prompts that work in any AI tool, and turn one in-world screens
 :::
 
 ::: grid
-::: dark 🧭
+::: dark compass
 ^ New to Virtlantis
 
 ## Begin Your Adventure
@@ -42,7 +42,7 @@ No headset or prior experience needed. We will guide you through your first step
 
 [Start here](start-here.html)
 :::
-::: dark ↩️
+::: dark undo-2
 ^ Returning learners
 
 ## Welcome Back to Virtlantis
@@ -60,17 +60,17 @@ Catch up on who we are, what has changed and where we are heading next, then jum
 Many places in Second Life are open to anyone and anything. Virtlantis is different: it is a protected space for educators and learners, with zero tolerance for disruptions and covenant violations. People who teach or learn here can expect to be left in peace to get on with it.
 
 ::: grid
-::: card 🛡️
+::: card shield-check
 ### Clear covenant
 
 A Moderate-rated, educational and artistic space with firm rules for everyone.
 :::
-::: card 🚫
+::: card ban
 ### Zero tolerance
 
 Disruptions and covenant violations are dealt with, not ignored.
 :::
-::: card 🔒
+::: card lock
 ### Technical measures
 
 Several technical measures can keep a classroom free from disruption.
@@ -172,7 +172,7 @@ More from the blog: [all posts](blog.html) · [activity recipes](recipes.html)
 
 ## Create Together
 
-::: card 🎤
+::: split club
 ~ AI and virtual world creativity · Open to collaboration
 
 ## Prim Man Studios: Create With Us
@@ -219,21 +219,21 @@ Join with a role that fits you: learner, trainer, builder or creator.
 Poems, song lyrics, mini-lessons and more, made by the community with our prompts, free to download and reuse. CC0 (public domain) by default, unless the author chooses another license.
 
 ::: grid
-::: card 📚
+::: card library
 ### Shared Library
 
 Browse and download poems, lyrics and mini-lessons made by the community.
 
 [Browse](library.html)
 :::
-::: card 💡
+::: card lightbulb
 ### Prompt Library
 
 Platform-independent prompts for poems, lyrics and mini-lessons. Test them, share them, remix them.
 
 [Get prompts](prompts.html)
 :::
-::: card 🤝
+::: card handshake
 ### Contribute
 
 How to share your own work with the community and which license to choose for it.

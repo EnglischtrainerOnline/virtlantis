@@ -5,19 +5,19 @@ lead: Have a question about Virtlantis? Interested in teaching, organizing an ac
 img: campus
 ===
 ::: grid
-::: card ✉️
+::: card mail
 ### Email
 
 [info@virtlantis.com](mailto:info@virtlantis.com)
 
 Bookings, class scheduling, events, support and general questions.
 :::
-::: card 🧑‍🏫
+::: card presentation
 ### In-world
 
 Ask for Kip Yellowjacket.
 :::
-::: card 🌐
+::: card globe
 ### Official website
 
 [virtlantis.com](https://virtlantis.com)

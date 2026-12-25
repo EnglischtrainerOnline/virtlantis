@@ -65,6 +65,6 @@ Once you feel a little more confident, help the next newcomer. Greet them, slow 
 
 Feel free to change it. The best plan is the one you will actually follow.
 
-::: dark 📚
+::: dark library
 **Share what you create.** Poems, mini-lessons and dialogues you make with our prompts can be shared in the [Community Library](library.html), free for others to reuse.
 :::

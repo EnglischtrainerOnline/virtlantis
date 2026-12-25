@@ -24,7 +24,7 @@ Spending time in a virtual world is fun, but fun alone does not guarantee progre
 [Read the post](post-five-habits.html)
 :::
 
-::: dark 🍳
+::: dark chef-hat
 ## Activity Recipes
 
 Ideas for language learning activities in Second Life.

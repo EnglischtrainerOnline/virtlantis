@@ -6,7 +6,7 @@ img: club
 ===
 ## Featured Project
 
-::: card 🎤
+::: card mic-vocal
 ~ Music and art · Open to collaboration
 
 ## Prim Man Studios
@@ -23,17 +23,17 @@ A music and art project born in Second Life, and a shared vehicle for community 
 More spotlights will appear here as community members share their work.
 
 ::: grid
-::: card 🎵
+::: card music
 ### Musicians
 
 Songs, soundscapes and live sessions made in-world. Coming soon.
 :::
-::: card 🖼️
+::: card image
 ### Artists and builders
 
 Installations, scenes and builds across the regions. Coming soon.
 :::
-::: card 📝
+::: card notebook-pen
 ### Writers and teachers
 
 Poems, stories, mini-lessons and learning projects. Coming soon.

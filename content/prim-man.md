@@ -12,32 +12,32 @@ actions: [Watch on YouTube](https://www.youtube.com/@PrimManStudios){.btn} [prim
 Prim Man is open to collaboration. These are the kinds of projects the community can take part in. Tell us what you would like to try, and we will shape it with you.
 
 ::: grid
-::: card 🎵
+::: card music
 ### In-world music making
 
 Jam, record and perform together in Second Life, from shared tracks to live sessions.
 :::
-::: card 📝
+::: card notebook-pen
 ### Lyrics and spoken word
 
 Write verses, hooks and poems with the Prompt Library, then bring them into a song.
 :::
-::: card 🖼️
+::: card image
 ### Visuals and scenes
 
 Build sets, stage avatars and make album art, lyric videos and screenshots for releases.
 :::
-::: card 🤖
+::: card bot
 ### AI as a creative partner
 
 Try AI tools for sound, image and text, with a human making the choices and doing the editing.
 :::
-::: card 🎭
+::: card drama
 ### Characters and voices
 
 Invent a persona or avatar voice of your own and let it join the project.
 :::
-::: card 🎓
+::: card graduation-cap
 ### Learning through making
 
 Use songs and lyrics for listening, vocabulary and writing practice with your learners.

@@ -49,17 +49,17 @@ At Virtlantis, AI is a tool for learning and creativity, not a replacement for t
 Virtlantis shares prompts, not tied-down tools. A good prompt is plain text that works in Claude, ChatGPT, Gemini, Suno or whatever comes next, so nothing here depends on one company or one product. Write it, test it, share it, remix it.
 
 ::: grid
-::: card ✍️
+::: card pencil-line
 ### Create
 
 Write a prompt for a poem, lyric, mini-lesson, dialogue or quiz.
 :::
-::: card 🧪
+::: card flask-conical
 ### Test
 
 Try it in more than one AI tool and note what works.
 :::
-::: card 🔁
+::: card repeat
 ### Share and remix
 
 Add it to the Prompt Library so others can adapt it.

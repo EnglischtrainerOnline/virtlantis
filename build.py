@@ -52,13 +52,52 @@ def md(text):
     return out.replace("<table>", '<div class="table"><table>').replace("</table>", "</table></div>")
 
 
-def render(lines):
+def icon_svg(name):
+    svg = (ROOT / "assets/icons" / f"{name}.svg").read_text(encoding="utf-8")
+    svg = re.sub(r"<!--.*?-->|\s(?:class|width|height)=\"[^\"]*\"(?=[^>]*viewBox)", "", svg, flags=re.S)
+    return f'<span class="icon" aria-hidden="true">{svg.strip()}</span>'
+
+
+def sections(parts):
+    """Group top-level parts into sections: a new one starts at each h2 or rule.
+
+    Text-only sections get the heading beside the text; sections with cards or
+    images keep the heading above and use the full width.
+    """
+    found = [{"head": "", "body": [], "wide": False, "rule": False}]
+    for kind, text in parts:
+        pieces = [text] if kind else re.split(r"(?=<h2>)|(?=<hr />)|(?<=<hr />)", text)
+        for piece in pieces:
+            if not piece.strip():
+                continue
+            if not kind and piece.strip() == "<hr />":
+                found.append({"head": "", "body": [], "wide": False, "rule": True})
+                continue
+            if not kind and piece.lstrip().startswith("<h2>"):
+                head, rest = piece.split("</h2>", 1)
+                if found[-1]["head"] or found[-1]["body"]:
+                    found.append({"head": "", "body": [], "wide": False, "rule": False})
+                found[-1]["head"] = head.strip() + "</h2>"
+                piece = rest
+            found[-1]["body"].append(piece)
+            found[-1]["wide"] |= kind in ("grid", "split", "discord", "faq")
+    out = []
+    for s in found:
+        body = "\n".join(s["body"]).strip()
+        if not (s["head"] or body):
+            continue
+        css = ("wide" if s["wide"] else "side" if s["head"] else "plain") + (" rule" if s["rule"] else "")
+        out.append(f'<section class="{css}">{s["head"]}\n<div class="flow">{body}</div></section>')
+    return "\n".join(out)
+
+
+def render(lines, top=False):
     """Render markdown plus nested ::: blocks. Returns (html, child_count)."""
     out, buf, blocks, i = [], [], 0, 0
 
     def flush():
         if "".join(buf).strip():
-            out.append(md("\n".join(buf)))
+            out.append(("", md("\n".join(buf))))
         buf.clear()
 
     while i < len(lines):
@@ -80,34 +119,34 @@ def render(lines):
         inner, count = render(lines[i + 1:j - 1])
         kind, _, arg = line[4:].strip().partition(" ")
         blocks += 1
-        icon = f'<span class="icon" aria-hidden="true">{arg}</span>' if arg else ""
+        icon = icon_svg(arg) if arg and kind in ("card", "dark") else ""
         if kind == "grid":
-            out.append(f'<div class="grid n{count}">{inner}</div>')
+            out.append((kind, f'<div class="grid n{count}">{inner}</div>'))
         elif kind == "card":
-            out.append(f'<div class="card">{icon}{inner}</div>')
+            out.append((kind, f'<div class="card">{icon}{inner}</div>'))
         elif kind == "dark":
-            out.append(f'<div class="card dark">{icon}{inner}</div>')
+            out.append((kind, f'<div class="card dark">{icon}{inner}</div>'))
         elif kind == "note":
-            out.append(f'<div class="note">{inner}</div>')
+            out.append((kind, f'<div class="note">{inner}</div>'))
         elif kind == "split":
-            out.append(f'<div class="split"><div class="card">{inner}</div>'
-                       f'<img src="{img(arg)}" alt="" loading="lazy"></div>')
+            out.append((kind, f'<div class="split"><div class="card">{inner}</div>'
+                       f'<img src="{img(arg)}" alt="" loading="lazy"></div>'))
         elif kind == "tile":
-            out.append(f'<div class="tile"><img src="{img(arg)}" alt="" loading="lazy">{inner}</div>')
+            out.append((kind, f'<div class="tile"><img src="{img(arg)}" alt="" loading="lazy">{inner}</div>'))
         elif kind == "faq":
-            out.append(f"<details><summary>{html.escape(arg)}</summary>{inner}</details>")
+            out.append((kind, f"<details><summary>{html.escape(arg)}</summary>{inner}</details>"))
         elif kind == "placeholder":
-            out.append(f'<div class="placeholder">{html.escape(arg)}</div>')
+            out.append((kind, f'<div class="placeholder">{html.escape(arg)}</div>'))
         elif kind == "discord":
-            out.append(f'<div class="split"><div class="card">{inner}</div>'
+            out.append((kind, f'<div class="split"><div class="card">{inner}</div>'
                        '<div class="embed" data-discord="1219253414030999672">'
                        '<p>The live panel is loaded from Discord, which then receives your IP address.</p>'
-                       '<button type="button" class="btn">Show who is online</button></div></div>')
+                       '<button type="button" class="btn">Show who is online</button></div></div>'))
         else:
             sys.exit(f"Unknown block: {kind}")
         i = j
     flush()
-    return "\n".join(out), blocks
+    return sections(out) if top else "\n".join(text for _, text in out), blocks
 
 
 def page(slug, meta, body):
@@ -120,8 +159,10 @@ def page(slug, meta, body):
     title = "Virtlantis: a free virtual learning community" if home else f"{meta['title']} | Virtlantis"
     robots = '<meta name="robots" content="noindex">' if UNDER_CONSTRUCTION else ""
     banner = ('<p class="construction"><strong>Under construction.</strong> '
-              "This site is being built. Details may change.</p>") if UNDER_CONSTRUCTION else ""
+              "<span>This site is being built. Details may change.</span></p>") if UNDER_CONSTRUCTION else ""
     desc = meta.get("desc", meta.get("lead", ""))
+    reading = ' class="reading"' if slug.startswith(("post-", "recipe-")) else ""
+    lead = f'<p class="lead">{e(meta["lead"])}</p>' if "lead" in meta else ""
     actions = md(meta["actions"]) if "actions" in meta else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -134,14 +175,14 @@ def page(slug, meta, body):
 <meta name="theme-color" content="#0F2A3A">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body{reading}>
 <a class="skip" href="#main">Skip to content</a>
 {banner}
 <header class="nav"><a class="brand" href="index.html">Virtlantis</a><nav aria-label="Main">{nav}</nav></header>
 <main id="main">
 <section class="hero{' home' if home else ''}" style="--img:url('{img(meta['img'])}')">
 <div><p class="kicker">{e(meta['kicker'])}</p><h1>{e(meta['h1'])}</h1>
-<p class="lead">{e(meta.get('lead', ''))}</p>{actions}</div>
+{lead}{actions}</div>
 </section>
 <div class="body">
 {body}
@@ -165,7 +206,7 @@ def main():
     for src in sorted((ROOT / "content").glob("*.md")):
         head, _, text = src.read_text(encoding="utf-8").partition("\n===\n")
         meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
-        body, _ = render(text.splitlines())
+        body, _ = render(text.splitlines(), top=True)
         (ROOT / f"{src.stem}.html").write_text(page(src.stem, meta, body), encoding="utf-8")
         slugs.add(src.stem)
     bad = []

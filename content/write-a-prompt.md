@@ -38,7 +38,7 @@ Then **improve** it: read the result, change one thing in the prompt and try aga
 - Change one word in a prompt and describe what changed
 - Share your best prompt in the Prompt Library
 
-::: dark 🤝
+::: dark handshake
 ## Share Your Prompt
 
 Use the Prompt Library template: goal, prompt text, placeholders, example output, tips and notes for tools. Credit yourself, and credit the original if you remixed someone else's prompt.

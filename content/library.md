@@ -10,7 +10,7 @@ These two entries are samples that show how the library will look. Community wor
 :::
 
 ::: grid
-::: card 📜
+::: card scroll-text
 ~ Sample poem · English, A2 · CC0
 
 ## Harbor Lights
@@ -27,7 +27,7 @@ The water holds the evening light,<br>The boats are resting, calm and white.<br>
 
 ~ Written with an AI tool (Claude), from the prompt [Short Poem About a Place](prompts.html)
 :::
-::: card 🍽️
+::: card utensils
 ~ Sample mini-lesson · English, A1 to A2 · CC BY
 
 ## Ordering Food

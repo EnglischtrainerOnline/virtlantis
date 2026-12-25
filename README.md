@@ -25,3 +25,5 @@ Set `UNDER_CONSTRUCTION = False` in `build.py` and rebuild. This removes the ban
 ## Credits
 
 Fonts: Alegreya and Alegreya Sans, SIL Open Font License (see `assets/fonts/`).
+
+Icons: Lucide, ISC License (see `assets/icons/`). In `content/`, `::: card mail` shows the icon `assets/icons/mail.svg`.

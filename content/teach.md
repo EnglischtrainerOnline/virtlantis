@@ -1,6 +1,6 @@
 title: Teach
 kicker: For educators
-h1: Your Classroom. Your Ideas. Your Space.
+h1: Your Classroom. Your Ideas. Your Space.
 lead: Free educator parcels, Holodeck classrooms and a community of fellow educators to compare notes with.
 img: lab
 ===
@@ -48,7 +48,7 @@ Educator parcels are **free**: all 14 currently available parcels are offered at
 
 ## How to Request a Parcel
 
-::: card ✉️
+::: card mail
 **Educator parcel enquiries**
 
 In-world: Kip Yellowjacket

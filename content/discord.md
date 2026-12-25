@@ -29,42 +29,42 @@ New here? Start with the welcome channel.
 The channel layout is being set up and may change as the community grows.
 
 ::: grid
-::: card 📣
+::: card megaphone
 ### Announcements
 
 News, event reminders and new parcels, posted where you will see them.
 
 [Events and activities](events.html)
 :::
-::: card 🗣️
+::: card messages-square
 ### Conversation Café
 
 Text and voice practice, with places for different levels.
 
 [The Holodeck](holodeck.html)
 :::
-::: card 🎓
+::: card graduation-cap
 ### Trainer Lounge
 
 A private place for educators to swap ideas and plan classes.
 
 [Teach](teach.html)
 :::
-::: card 📚
+::: card library
 ### Library and Prompts
 
 Share and talk about prompts, poems, lyrics and mini-lessons.
 
 [Shared Library](library.html)
 :::
-::: card 🎤
+::: card mic-vocal
 ### Creators' Corner
 
 Music, art and lyrics made together, with Prim Man and others.
 
 [Creators and Projects](creators.html)
 :::
-::: card 📷
+::: card camera
 ### Sim Snapshots
 
 Post your favorite spots from across the regions.
@@ -76,22 +76,22 @@ Post your favorite spots from across the regions.
 When you join, you can choose what brings you to Virtlantis. Your choice unlocks the channels that fit you, and you can change it at any time.
 
 ::: grid
-::: dark 🎓
+::: dark graduation-cap
 ### Learner
 
 Practice, ask questions and meet people at your level.
 :::
-::: dark 🧑‍🏫
+::: dark presentation
 ### Trainer
 
 Plan classes, share materials and reserve spaces.
 :::
-::: dark 🛠️
+::: dark wrench
 ### Builder
 
 Share builds, landscaping and ideas for the regions.
 :::
-::: dark 🎨
+::: dark palette
 ### Creator
 
 Make music, art and lyrics together with others.
@@ -111,17 +111,17 @@ The best of what the community makes finds its way onto the website, free to reu
 Virtlantis is a protected space for educators and learners, and that does not change outside the virtual world. Everyone agrees to the community rules when they join, and people who disrupt the community are removed.
 
 ::: grid
-::: card 🔞
+::: card id-card
 ### Adults only
 
 The Virtlantis community is for people aged 18 and over.
 :::
-::: card 📜
+::: card scroll-text
 ### Clear rules
 
 The [community guidelines](community.html) apply here exactly as they do in-world.
 :::
-::: card 🔒
+::: card lock
 ### Your privacy
 
 Share only what you are comfortable sharing, and keep personal details private.

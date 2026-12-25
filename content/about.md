@@ -52,17 +52,17 @@ We want Virtlantis to become a lively international meeting place for lifelong l
 ## Core Identity
 
 ::: grid
-::: card 🌍
+::: card earth
 ### International and welcoming
 
 People from different countries, cultures and backgrounds meet and share knowledge.
 :::
-::: card 🎓
+::: card graduation-cap
 ### Free and open learning
 
 Educational opportunities and community spaces without a commercial focus.
 :::
-::: card 🤝
+::: card handshake
 ### Community and collaboration
 
 A place for educators, learners, artists, creators and curious visitors.
